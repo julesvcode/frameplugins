@@ -13,9 +13,9 @@ Want to turn your Framer website into an online shop? There are some brilliant p
 
 If you're looking for a powerful way to build Shopify stores, [Frameship](/plugins/frameship) is a game-changing option. This plugin lets you create complete online shops using Framer's design tools, without writing a single line of code. What's brilliant about it is how quickly you can get started - connecting your Shopify store takes less than a minute.
 
-The plugin comes with over 20 ready-made e-commerce components that you can simply drag and drop into your design. Everything syncs automatically with your Shopify data, so you don't have to worry about keeping product information up to date. Plus, it's built with SEO in mind, helping your store get noticed online.
+Frameship 2.0 is a one-time payment per site, with no subscription: Launch is $119 and Scale is $279. Scale includes 48+ Pro Components, plus subscriptions, discount codes, customer accounts, product bundles, cart upsells, Shopify Markets (country and currency), and advanced filtering. Product data still syncs automatically with Shopify, and the plugin is built with SEO in mind.
 
-Price: **Paid** (5% OFF with code **FMPT10**) <br>
+Price: **Launch $119 or Scale $279, one-time per site** (5% OFF with code **FMPT10**) <br>
 Plugin link: [Frameship](/plugins/frameship)
 
 ## 2. [Frameshop](/plugins/frameshop)

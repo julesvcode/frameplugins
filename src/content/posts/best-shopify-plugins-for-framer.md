@@ -43,15 +43,13 @@ Plugin link: [Shopiframe](/plugins/shopiframe)
 
 ![image](../plugins/images/frameship-thumb.webp)
 
-Last but certainly not least, we have [Frameship](/plugins/frameship) - a plugin that's all about getting you up and running quickly. If you're the type who wants to dive straight in without much setup faff, this one's worth checking out.
+Last but certainly not least, we have [Frameship](/plugins/frameship). If you're the type who wants to dive straight in without much setup faff, this one's worth checking out. Connecting your Shopify store to Framer still takes under a minute, and Frameship 2.0 adds a much fuller store on top of that fast start.
 
-One of Frameship's biggest selling points is its lightning-fast setup - we're talking under a minute to connect your Shopify store to Framer. Once you're connected, you get access to over 20 e-commerce components that you can drag and drop into your designs.
-
-What sets Frameship apart is its one-time payment model. Unlike some other solutions that charge recurring fees, you pay once and can build as many stores as you like. Plus, it's built with SEO in mind, helping your shop get noticed in search results.
+Pricing is a one-time payment per site, with no subscription. Launch is $119. Scale is $279, and that plan adds subscriptions, discount codes, customer accounts, product bundles, cart upsells, Shopify Markets (country and currency), advanced filtering, and 48+ Pro Components you can drag and drop into your designs. It's also built with SEO in mind, helping your shop get noticed in search results.
 
 [Get 5% OFF with the code FMPT10](https://frameship.io)
 
-Price: **Paid** <br>
+Price: **Launch $119 or Scale $279, one-time per site** <br>
 Plugin link: [Frameship](/plugins/frameship)
 
 
@@ -61,7 +59,7 @@ Each plugin has its own strengths, and the best choice depends on your specific 
 
 - Choose Framer Commerce if you want the most comprehensive feature set and don't mind a bit of complexity.
 - Go for Shopiframe if you prefer simplicity and want room to grow
-- Pick Frameship if you want to get started quickly and appreciate a one-time payment model
+- Pick Frameship if you want a fast setup and a one-time fee per site, with Scale covering subscriptions, markets, bundles, and the rest of the 2.0 store features
 
 These plugins are just the tip of the iceberg when it comes to enhancing your Framer website. Whether you're building your first online shop or looking to upgrade an existing one, these tools can help you create something brilliant without getting bogged down in technical details.
 
