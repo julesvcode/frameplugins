@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import ToolCardDeal from "../components/ToolCardDeal.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import BFBanner from "../components/BFBanner.astro";
 
 const allPlugins = await getCollection("plugins");
 const discountedPlugins = allPlugins.filter(plugin => plugin.data.discount !== undefined);
@@ -20,6 +21,7 @@ const discountedPlugins = allPlugins.filter(plugin => plugin.data.discount !== u
       </p>
     </div>
   </section>
+  <BFBanner />
   <section>
     <div class="grid grid-col-1 sm:grid-cols-2 md:grid-cols-3 gap-6 pt-4">
       {discountedPlugins.map((plugin) => <ToolCardDeal plugins={plugin} />)}
